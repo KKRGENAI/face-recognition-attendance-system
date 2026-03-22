@@ -1,0 +1,5 @@
+Attendance CSV and Excel reports are stored here.
+Files are named: attendance_YYYY-MM-DD.csv
+
+Run: python report_generator.py
+to generate reports.

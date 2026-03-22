@@ -1,0 +1,6 @@
+This folder stores registered face images.
+Each person gets their own subfolder: ID_Name/
+Example: STU001_John_Doe/
+
+Run: python register_face.py
+to register new faces.

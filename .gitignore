@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Database (contains personal data - don't commit)
+database/attendance.db
+
+# Face Images (personal data - don't commit actual faces)
+known_faces/*/
+!known_faces/.gitkeep
+
+# Attendance Records (personal data)
+attendance_records/*.csv
+attendance_records/*.xlsx
+!attendance_records/.gitkeep
+
+# Screenshots
+screenshot_*.jpg
+screenshot_*.png
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+logs/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Distribution
+*.tar.gz
+*.zip
